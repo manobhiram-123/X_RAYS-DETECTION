@@ -1,0 +1,23 @@
+# Virtual environments
+venv310/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data and models
+data/
+*.csv
+*.zip
+*.tar.gz
+*.jpg
+*.png
+*.h5
+*.hdf5
+*.pth
+*.pt
+
+# System files
+.DS_Store
+Thumbs.db
